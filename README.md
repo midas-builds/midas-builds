@@ -9,10 +9,10 @@ The production engine is private; the reusable parts are shared as open source.
 
 ## Open source
 
-- [tio-engine-oss](https://github.com/correadigital77/tio-engine-oss) — dependency-free Rust
+- [tio-agent-kit](https://github.com/midas-builds/tio-agent-kit) — dependency-free Rust
   utilities for agentic automation: retry/backoff, deduplication, publishing windows,
   link checks and deterministic copy fallback. MIT licensed, tested.
-- [Pandora](https://github.com/correadigital77/Pandora) — research archive of trading-system
+- [Pandora](https://github.com/midas-builds/Pandora) — research archive of trading-system
   blueprints and prototypes (2026). Not maintained, not financial advice.
 
 ## Currently
